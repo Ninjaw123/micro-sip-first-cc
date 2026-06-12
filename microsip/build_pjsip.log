@@ -1,0 +1,117 @@
+
+  pjlib_util.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjlib-util\lib\pjlib-util-x86_64-x64-vc14-Release.lib
+  pjlib.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjlib\lib\pjlib-x86_64-x64-vc14-Release.lib
+  pjmedia.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\lib\pjmedia-x86_64-x64-vc14-Release.lib
+  pjmedia_audiodev.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\lib\pjmedia-audiodev-x86_64-x64-vc14-Release.lib
+  pjmedia_codec.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\lib\pjmedia-codec-x86_64-x64-vc14-Release.lib
+  pjmedia_videodev.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\lib\pjmedia-videodev-x86_64-x64-vc14-Release.lib
+  pjnath.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjnath\lib\pjnath-x86_64-x64-vc14-Release.lib
+  sip_config.c
+  sip_transport_udp.c
+  sip_util_statefull.c
+  正在生成代码...
+  pjsip_core.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjsip\lib\pjsip-core-x86_64-x64-vc14-Release.lib
+  pjsip_simple.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjsip\lib\pjsip-simple-x86_64-x64-vc14-Release.lib
+  pjsip_ua.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjsip\lib\pjsip-ua-x86_64-x64-vc14-Release.lib
+  pjsua2_lib.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjsip\lib\pjsua2-lib-x86_64-x64-vc14-Release.lib
+  pjsua_lib.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjsip\lib\pjsua-lib-x86_64-x64-vc14-Release.lib
+  libbaseclasses.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\third_party\lib\libbaseclasses-x86_64-x64-vc14-Release.lib
+  libg7221codec.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\third_party\lib\libg7221codec-x86_64-x64-vc14-Release.lib
+  libgsmcodec.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\third_party\lib\libgsmcodec-x86_64-x64-vc14-Release.lib
+  libilbccodec.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\third_party\lib\libilbccodec-x86_64-x64-vc14-Release.lib
+  libmilenage.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\third_party\lib\libmilenage-x86_64-x64-vc14-Release.lib
+  libresample.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\third_party\lib\libresample-x86_64-x64-vc14-Release.lib
+  libspeex.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\third_party\lib\libspeex-x86_64-x64-vc14-Release.lib
+  libsrtp.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\third_party\lib\libsrtp-x86_64-x64-vc14-Release.lib
+  fft4g.c
+  ring_buffer.c
+  auto_correlation.c
+  auto_corr_to_refl_coef.c
+  complex_bit_reverse.c
+  complex_fft.c
+  copy_set_operations.c
+  cross_correlation.c
+  division_operations.c
+  dot_product_with_scale.c
+  downsample_fast.c
+  energy.c
+  filter_ar.c
+  filter_ar_fast_q12.c
+  filter_ma_fast_q12.c
+  get_hanning_window.c
+  get_scaling_square.c
+  ilbc_specific_functions.c
+  levinson_durbin.c
+  lpc_to_refl_coef.c
+  正在生成代码...
+  正在编译...
+  min_max_operations.c
+  randomization_functions.c
+  real_fft.c
+  refl_coef_to_lpc.c
+  resample.c
+  resample_48khz.c
+  resample_by_2.c
+  resample_by_2_internal.c
+  resample_fractional.c
+  splitting_filter.c
+  spl_init.c
+  spl_sqrt.c
+  spl_sqrt_floor.c
+  sqrt_of_one_minus_x_squared.c
+  vector_scaling_operations.c
+  aecm_core.c
+  aecm_core_c.c
+  echo_control_mobile.c
+  aec_core.c
+  aec_core_sse2.c
+  正在生成代码...
+  正在编译...
+  aec_rdft.c
+  aec_rdft_sse2.c
+  aec_resampler.c
+  echo_cancellation.c
+  noise_suppression.c
+  noise_suppression_x.c
+  nsx_core.c
+  nsx_core_c.c
+  ns_core.c
+  delay_estimator.c
+  delay_estimator_wrapper.c
+  正在生成代码...
+  cpu_features.cc
+  libwebrtc.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\third_party\lib\libwebrtc-x86_64-x64-vc14-Release.lib
+  compare.cc
+  compare_common.cc
+  compare_win.cc
+  convert.cc
+  convert_argb.cc
+  convert_from.cc
+  convert_from_argb.cc
+  convert_jpeg.cc
+  convert_to_argb.cc
+  convert_to_i420.cc
+  cpu_id.cc
+  mjpeg_decoder.cc
+  mjpeg_validate.cc
+  planar_functions.cc
+  rotate.cc
+  rotate_any.cc
+  rotate_argb.cc
+  rotate_common.cc
+  rotate_win.cc
+  row_any.cc
+  正在生成代码...
+  正在编译...
+  row_common.cc
+  row_win.cc
+  scale.cc
+  scale_any.cc
+  scale_argb.cc
+  scale_common.cc
+  scale_win.cc
+  video_common.cc
+  正在生成代码...
+  libyuv.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\third_party\lib\libyuv-x86_64-x64-vc14-Release.lib
+  dummy.c
+  libpjproject.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\lib\libpjproject-x86_64-x64-vc14-Release.lib

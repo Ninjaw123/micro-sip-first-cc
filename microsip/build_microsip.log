@@ -1,0 +1,155 @@
+
+  stdafx.cpp
+  AAOptionsDlg.cpp
+  AccountDlg.cpp
+  AddDlg.cpp
+  addons.cpp
+  BaseDialog.cpp
+  ButtonBottom.cpp
+  ButtonDialer.cpp
+  ButtonEx.cpp
+  ButtonSafe.cpp
+  Calls.cpp
+  CListCtrl_Sortable.cpp
+  CListCtrl_SortItemsEx.cpp
+  ClosableTabCtrl.cpp
+  Contacts.cpp
+  Dialer.cpp
+  FeatureCodesDlg.cpp
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“AddDlg.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“CListCtrl_SortItemsEx.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“CListCtrl_Sortable.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“AccountDlg.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“FeatureCodesDlg.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“addons.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“Dialer.cpp”)
+  
+  global.cpp
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“BaseDialog.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“Contacts.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“AAOptionsDlg.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“Calls.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“ClosableTabCtrl.cpp”)
+  
+  IconButton.cpp
+  jumplist.cpp
+  CListCtrl_ToolTip.cpp
+  CMask.cpp
+  Crypto.cpp
+  CSVFile.cpp
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\lib\MessageBoxX.h(38,9): warning C4005: “_NODISCARD”: 宏重定义 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“Contacts.cpp”)
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\vcruntime.h(318,13):
+      参见“_NODISCARD”的前一个定义
+  
+  Hid.cpp
+  json_reader.cpp
+  json_value.cpp
+  json_writer.cpp
+  langpack.cpp
+  LevelsSliderCtrl.cpp
+  Markup.cpp
+  MessageBoxX.cpp
+  ModelessMessageBox.cpp
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\resource.h(520,9): warning C4005: “ID_CMD”: 宏重定义 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“jumplist.cpp”)
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\winioctl.h(10170,9):
+      参见“ID_CMD”的前一个定义
+  
+  MSIP.cpp
+  StdioFileEx.cpp
+  VisualStylesXP.cpp
+  mainDlg.cpp
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“global.cpp”)
+  
+  MessagesDlg.cpp
+  microsip.cpp
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“lib/Hid.cpp”)
+  
+  Preview.cpp
+  RinginDlg.cpp
+  settings.cpp
+  SettingsDlg.cpp
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\lib\MessageBoxX.h(38,9): warning C4005: “_NODISCARD”: 宏重定义 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“lib/MessageBoxX.cpp”)
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\vcruntime.h(318,13):
+      参见“_NODISCARD”的前一个定义
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\winioctl.h(10170,9): warning C4005: “ID_CMD”: 宏重定义 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“lib/Hid.cpp”)
+      C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\resource.h(520,9):
+      参见“ID_CMD”的前一个定义
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\lib\Hid.cpp(38,9): warning C4005: “HID_USAGE_TELEPHONY_HOOK_SWITCH”: 宏重定义 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\hidusage.h(2862,9):
+      参见“HID_USAGE_TELEPHONY_HOOK_SWITCH”的前一个定义
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\lib\Hid.cpp(40,9): warning C4005: “HID_USAGE_TELEPHONY_REDIAL”: 宏重定义 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\hidusage.h(2866,9):
+      参见“HID_USAGE_TELEPHONY_REDIAL”的前一个定义
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\lib\Hid.cpp(41,9): warning C4005: “HID_USAGE_TELEPHONY_FLASH”: 宏重定义 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\hidusage.h(2863,9):
+      参见“HID_USAGE_TELEPHONY_FLASH”的前一个定义
+  
+  ShortcutsDlg.cpp
+  StatusBar.cpp
+  Transfer.cpp
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“lib/MSIP.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“mainDlg.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“MessagesDlg.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“microsip.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“RinginDlg.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“settings.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“SettingsDlg.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“ShortcutsDlg.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“StatusBar.cpp”)
+  
+C:\Users\we go\Documents\trae_projects\first cc\microsip\src\pjmedia\include\pjmedia-codec\g7221.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失 [C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\microsip.vcxproj]
+  (编译源文件“Transfer.cpp”)
+  
+    正在创建库 C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\x64\Release\microsip.lib 和对象 C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\x64\Release\microsip.exp
+  正在生成代码
+  已完成代码的生成
+  microsip.vcxproj -> C:\Users\we go\Documents\trae_projects\first cc\microsip\src\MicroSIP-3.22.3-src\x64\Release\microsip.exe

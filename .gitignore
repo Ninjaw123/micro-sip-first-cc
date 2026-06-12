@@ -1,0 +1,47 @@
+# Build outputs
+*/Release/
+*/Debug/
+*/x64/
+*/Win32/
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.exp
+*.tlog/
+*.lastbuildstate
+*.unsuccessfulbuild
+*.idb
+*.ipdb
+*.iobj
+*.ipch
+
+# Compiled libraries
+*.lib
+*.dll
+*.exe
+*.res
+
+# CMake build output
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.cmake
+
+# Visual Studio
+.vs/
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.vcxproj.user
+
+# Backup files
+*.zip
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
